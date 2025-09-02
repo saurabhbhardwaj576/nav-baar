@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f8;
+}
+
+header {
+    background: #22223b;
+    color: #fff;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    height: 64px;
+    background: #4a4e69;
+    box-shadow: 0 2px 8px rgba(34,34,59,0.08);
+}
+
+.navbar .logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #f2e9e4;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    margin: 0 1.2rem;
+}
+
+.navbar ul li a {
+    color: #f2e9e4;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.navbar ul li a:hover, .navbar ul li a.active {
+    background: #9a8c98;
+    color: #22223b;
+}
+
+.navbar .search-container {
+    display: flex;
+    align-items: center;
+}
+
+.navbar input[type="text"] {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+    font-size: 1rem;
+    background: black;
+    color: #008000;
+}
+
+.navbar button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    background: rgb(114, 162, 181);
+    color: rgb(164, 81, 81));0
+    font-size: 2rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.navbar button:hover {
+    background: #808080;
+}
+
+main {
+    padding: 2rem;
+    min-height: 60vh;
+}
+
+footer {
+    background: #20b2aa;
+    color: #f2e9e4;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
